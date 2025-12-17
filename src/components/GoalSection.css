@@ -1,0 +1,73 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap');
+
+.goal-section {
+  padding: 40px 0;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+.goal1-section {
+ padding-bottom: 50px;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.goal-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1f2b6c;
+}
+
+.goal-underline {
+  width: 10%;
+  height: 3px;
+  /* background: #6c63ff; */
+  margin: 14px auto 30px;
+}
+
+.goal-text {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #3a3a3a;
+}
+
+/* BUTTONS */
+.goal-btn-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.goal-btn {
+  background: #ff004f;
+  color: #fff;
+  padding: 14px 36px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.goal-icon-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ff004f;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.goal-btn:hover,
+.goal-icon-btn:hover {
+  background: #e60045;
+}

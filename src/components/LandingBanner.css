@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap');
+
+/* .landing-banner {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #7b2ff7, #9f1ae2);
+  background-image: url("/images/background.jpg");
+  padding: 60px 0;
+  font-family: 'Poppins', sans-serif;
+} */
+
+.landing-banner {
+  position: relative;
+  min-height: 90vh;
+  padding: 60px 0;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* Background image */
+.landing-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("/images/background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 0;
+}
+
+/* Dark overlay */
+.landing-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* DARK overlay */
+  z-index: 1;
+}
+
+/* Content stays on top */
+.landing-banner > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* TOP TEXT */
+.banner-top-text {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* MAIN TITLE */
+.banner-title {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+/* HIGHLIGHT LINE */
+.banner-highlight {
+  font-size: 42px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+/* SUB TEXT */
+.banner-sub-text {
+  font-size: 18px;
+  font-weight: 600;
+  max-width: 520px;
+}
+
+/* FORM */
+.banner-form {
+  background: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.form-title {
+  font-weight: 500;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.submit-btn {
+   background: linear-gradient(135deg, #ff004f, #72190a);
+  color: #fff;
+  padding: 12px;
+  border-radius: 30px;
+  font-weight: 300;
+  border: none;
+}
+
+.submit-btn:hover {
+  background: #72190a;
+  color: #fff;
+}
